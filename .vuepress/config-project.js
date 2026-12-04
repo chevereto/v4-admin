@@ -48,5 +48,13 @@ module.exports = {
         smoothScroll: true,
         editLinks: true,
         lastUpdated: true,
+        nav_after: [
+            {
+                text: 'V4',
+                items: [
+                    { text: 'V5 admin manual', link: 'https://v5-admin.chevereto.com/' }
+                ]
+            }
+        ],
     },
 };
